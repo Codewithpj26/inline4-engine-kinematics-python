@@ -21,6 +21,21 @@ At its core, piston motion turns rotational crank travel into reciprocating line
 * **Piston Velocity & Acceleration:** First and second time derivatives of position—crucial for spotting peak inertial loads and high-stress zones.
 * **Inline-4 Phasing:** Models four cylinders operating in concert across the cycle.
 
+---
+
+## 🗂️ What's Inside This Repo
+
+| File | Role in the Pipeline |
+| :--- | :--- |
+| `engine_kinematics_simulator.py` | Runs the kinematic calculations, writes the CSV dataset, and builds the plot |
+| `engine_kinematics_data.csv` | Raw numerical output ready for custom plotting or further analysis |
+| `engine_kinematics_plot.png` | Visual summary chart embedded above |
+| `requirements.txt` | Python dependencies needed to run the simulation |
+| `.gitignore` | Ignores cache, virtual environment, and OS clutter files |
+| `.gitattributes` | Repository line-ending and file handling rules |
+
+---
+
 ## 📐 Simulation Parameters & CSV Columns
 
 ### Engine & Simulation Parameters
@@ -43,20 +58,8 @@ At its core, piston motion turns rotational crank travel into reciprocating line
 
 ---
 
-## 🗂️ What's Inside This Repo
-
-| File | Role in the Pipeline |
-| :--- | :--- |
-| `engine_kinematics_simulator.py` | Runs the kinematic calculations, writes the CSV dataset, and builds the plot |
-| `engine_kinematics_data.csv` | Raw numerical output ready for custom plotting or further analysis |
-| `engine_kinematics_plot.png` | Visual summary chart embedded above |
-| `.gitattributes` | Repository line-ending and file handling rules |
-
----
-
 ## 🚀 Quickstart
 
 ### 1. Install Dependencies
 ```bash
 pip install -r requirements.txt
-
