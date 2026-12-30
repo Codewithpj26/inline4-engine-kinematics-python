@@ -12,6 +12,14 @@ An engineering simulation script in Python that models slider-crank kinematics f
 
 ---
 
+## 📈 Sample Simulation Results (`3000 RPM` | `90 mm` Stroke)
+
+* **Max Stroke (Displacement):** `90.00 mm`
+* **Peak Piston Velocity:** `14.81 m/s`
+* **Peak Piston Acceleration:** `5819.66 m/s²`
+
+---
+
 ## 🔧 How It Works
 
 At its core, piston motion turns rotational crank travel into reciprocating linear motion:
@@ -63,3 +71,4 @@ At its core, piston motion turns rotational crank travel into reciprocating line
 ### 1. Install Dependencies
 ```bash
 pip install -r requirements.txt
+
