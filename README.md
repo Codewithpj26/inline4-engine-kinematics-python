@@ -21,6 +21,26 @@ At its core, piston motion turns rotational crank travel into reciprocating line
 * **Piston Velocity & Acceleration:** First and second time derivatives of position—crucial for spotting peak inertial loads and high-stress zones.
 * **Inline-4 Phasing:** Models four cylinders operating in concert across the cycle.
 
+## 📐 Simulation Parameters & CSV Columns
+
+### Engine & Simulation Parameters
+* **Engine Speed:** `3000 RPM` *(from plot header)*
+* **Stroke:** `90 mm` *(from plot header; corresponds to `Cyl2_Disp_mm` starting at `90.000 mm` at `0.0°`)*
+* **Crank Angle Step:** `1.0°` (`Crank_Angle_Deg` from `0.0` to `3.0` in sample rows)
+* **Connecting Rod Length / Bore / Firing Order:** *Add exact values from `engine_kinematics_simulator.py`*
+
+### CSV Output Schema (`engine_kinematics_data.csv`)
+
+| Column Name | Unit | Sample (`0.0°`–`3.0°`) | Description |
+| :--- | :--- | :--- | :--- |
+| `Crank_Angle_Deg` | `deg` | `0.0` to `3.0` | Crankshaft angle in degrees |
+| `Cyl1_Disp_mm` | `mm` | `0.000` to `0.081` | Cylinder 1 piston displacement in millimeters |
+| `Cyl1_Vel_m_s` | `m/s` | `0.000` to `0.969` | Cylinder 1 piston linear velocity in meters per second |
+| `Cyl1_Acc_m_s2` | `m/s²` | `5819.66` to `5806.57` | Cylinder 1 piston linear acceleration in meters per second squared |
+| `Cyl2_Disp_mm` | `mm` | `90.000` to `89.957` | Cylinder 2 piston displacement in millimeters |
+| `Cyl2_Vel_m_s` | `m/s` | `0.000` to `-0.511` | Cylinder 2 piston linear velocity in meters per second |
+| `Cyl2_Acc_m_s2` | `m/s²` | `-3062.98` to `-3063.90` | Cylinder 2 piston linear acceleration in meters per second squared |
+
 ---
 
 ## 🗂️ What's Inside This Repo
@@ -38,5 +58,5 @@ At its core, piston motion turns rotational crank travel into reciprocating line
 
 ### 1. Install Dependencies
 ```bash
-pip install numpy pandas matplotlib
+pip install -r requirements.txt
 
